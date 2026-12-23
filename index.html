@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Molly Hair Designs | Old Town Alexandria, VA</title>
+<link rel="icon" href="img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#2a2030">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--aub:#2a2030;--aub2:#3a2c43;--iv:#f6f1ea;--iv2:#efe7de;--mist:#ebe3f0;--lil:#c6b0dc;--lil2:#8f73aa;--ink:#241c29;--soft:#6c6271;--hair:#d9cfd3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--iv);color:var(--ink);font:300 16.5px/1.85 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;line-height:.98;margin:0;letter-spacing:-.015em}
+em{font-style:italic}
+.wrap{width:min(1280px,calc(100% - 72px));margin:0 auto}
+.cap{font:500 11px/1.4 Jost,sans-serif;letter-spacing:.34em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:54px;padding:0 34px;border-radius:999px;background:var(--lil);color:var(--aub);text-decoration:none;white-space:nowrap;font:500 11.5px/1 Jost,sans-serif;letter-spacing:.26em;text-transform:uppercase;border:1px solid var(--lil);transition:background .5s,color .5s,border-color .5s}
+.btn:hover{background:transparent;color:var(--lil)}
+.btn.dark{background:var(--aub);color:var(--iv);border-color:var(--aub)}
+.btn.dark:hover{background:transparent;color:var(--aub)}
+.btn.out{background:transparent;color:currentColor;border-color:currentColor}
+.btn.out:hover{background:var(--iv);color:var(--aub);border-color:var(--iv)}
+.tl{font:500 11.5px/1 Jost,sans-serif;letter-spacing:.26em;text-transform:uppercase;text-decoration:none;display:inline-flex;gap:14px;align-items:center}
+.tl::after{content:"";width:42px;height:1px;background:currentColor;transition:width .5s}
+.tl:hover::after{width:70px}
+.arch{border-radius:999px 999px 0 0;overflow:hidden}
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;color:var(--iv);transition:background .5s,color .5s,box-shadow .5s}
+header.solid{background:#f6f1eaf0;color:var(--ink);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--hair)}
+header .wrap{display:flex;align-items:center;gap:34px;min-height:84px}
+.logo{font:400 26px/1 "Cormorant Garamond",serif;text-decoration:none;white-space:nowrap;letter-spacing:.02em}
+header nav{display:flex;gap:26px;margin-left:auto}
+header nav a{white-space:nowrap;text-decoration:none;font:400 11px/1 Jost,sans-serif;letter-spacing:.26em;text-transform:uppercase;opacity:.8;transition:opacity .3s}
+header nav a:hover{opacity:1}
+header .btn{min-height:44px;padding:0 24px}
+header.solid .btn{background:var(--aub);color:var(--iv);border-color:var(--aub)}
+@media(max-width:1180px){header nav{display:none}header .btn{margin-left:auto}}
+/* hero */
+.hero{background:var(--aub);color:var(--iv);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:900px;height:900px;right:-260px;top:-300px;border-radius:50%;background:radial-gradient(circle,#8f73aa40,transparent 65%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:70px;align-items:end;min-height:100vh;padding:150px 0 90px}
+.hero .cap{color:var(--lil)}
+.hero h1{font-size:clamp(58px,7.6vw,128px);margin:30px 0 40px}
+.hero h1 em{color:var(--lil)}
+.hero .row{display:flex;gap:30px;align-items:center;flex-wrap:wrap}
+.hero .lede{max-width:430px;color:#d9cfe0;margin:0 0 44px;font-size:17.5px}
+.pf{position:relative;justify-self:end;width:min(100%,470px)}
+.pf .arch{border:1px solid #ffffff22}
+.pf .ring{position:absolute;inset:-18px 18px 18px -18px;border:1px solid #c6b0dc66;border-radius:999px 999px 0 0;pointer-events:none}
+.pf figcaption{display:flex;gap:16px;justify-content:space-between;margin-top:18px;color:#bfb2c8}
+.badge{position:absolute;left:-58px;bottom:70px;width:132px;height:132px;border-radius:50%;background:var(--iv);color:var(--aub);display:grid;place-items:center;text-decoration:none;box-shadow:0 20px 40px -20px #0008;transition:transform .6s}
+.badge:hover{transform:scale(1.06)}
+.badge svg{position:absolute;inset:0;animation:spin 28s linear infinite}
+.badge b{font:italic 300 30px/1 "Cormorant Garamond",serif}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:60px;padding:130px 0 70px;min-height:0}.pf{justify-self:center;width:min(86%,420px)}.badge{left:-30px;width:110px;height:110px}}
+/* marquee */
+.mq{background:var(--lil);color:var(--aub);overflow:hidden;white-space:nowrap;padding:22px 0}
+.mq div{display:inline-block;animation:mq 60s linear infinite;font:italic 300 clamp(26px,3vw,40px)/1 "Cormorant Garamond",serif}
+.mq i{font-style:normal;font-size:.5em;vertical-align:middle;margin:0 28px;color:var(--lil2)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* intro */
+.intro{padding:150px 0 120px;text-align:center}
+.intro .cap{color:var(--lil2)}
+.intro h2{font-size:clamp(54px,7.6vw,124px);margin:26px 0 50px}
+.intro h2 em{color:var(--lil2)}
+.intro .cols{display:grid;grid-template-columns:1fr 1fr;gap:56px;max-width:960px;margin:0 auto;text-align:left;color:var(--soft);font-size:17px}
+.intro .cols p{margin:0}
+.intro .cols p:first-child::first-letter{float:left;font:300 84px/.8 "Cormorant Garamond",serif;color:var(--lil2);padding:8px 12px 0 0}
+@media(max-width:800px){.intro{padding:100px 0 80px}.intro .cols{grid-template-columns:1fr;gap:20px}}
+/* services */
+.svc{padding:0 0 150px}
+.srow{display:grid;grid-template-columns:5fr 6fr;gap:90px;align-items:center;padding:70px 0;border-top:1px solid var(--hair)}
+.srow:nth-child(even){grid-template-columns:6fr 5fr}
+.srow:nth-child(even) .pic{order:2}
+.pic{position:relative;max-width:440px;width:100%;justify-self:center}
+.pic::before{content:"";position:absolute;inset:34px -34px -34px 34px;background:var(--mist);border-radius:999px 999px 0 0;z-index:-1}
+.srow:nth-child(even) .pic::before{inset:34px 34px -34px -34px}
+.pic img{width:100%}
+.srow .n{font:300 120px/.8 "Cormorant Garamond",serif;color:transparent;-webkit-text-stroke:1px var(--lil2)}
+.srow h3{font-size:clamp(40px,4.4vw,64px);margin:26px 0 22px}
+.srow h3 em{color:var(--lil2)}
+.srow p{color:var(--soft);max-width:480px;margin:0 0 34px}
+@media(max-width:860px){.srow,.srow:nth-child(even){grid-template-columns:1fr;gap:60px;padding:60px 0}.srow:nth-child(even) .pic{order:0}.pic{width:80%}}
+/* review */
+.review{position:relative;padding:190px 0;text-align:center;background:url(img/quote.jpg) center/cover}
+.review::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#f6f1ea99,#ebe3f0b3)}
+.review .wrap{position:relative}
+.review .cap{color:var(--lil2)}
+.review blockquote{margin:34px auto;max-width:1050px;font:300 italic clamp(40px,5.6vw,86px)/1.04 "Cormorant Garamond",serif;color:var(--aub)}
+.review cite{font:500 11px/1 Jost;letter-spacing:.34em;text-transform:uppercase;font-style:normal;color:var(--aub2)}
+/* dark split */
+.dark{background:var(--aub);color:var(--iv)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:110px;align-items:center;padding:160px 0}
+.split .cap{color:var(--lil2)}
+.dark .split .cap{color:var(--lil)}
+.split h2{font-size:clamp(48px,5.4vw,84px);margin:26px 0 36px}
+.split h2 em{color:var(--lil2)}
+.dark .split h2 em{color:var(--lil)}
+.split p{margin:0 0 20px;color:var(--soft)}
+.dark .split p{color:#d3c8da}
+.split figure{margin:0;position:relative;max-width:500px;justify-self:center;width:100%}
+.split figure .ring{position:absolute;inset:-20px -20px 20px 20px;border:1px solid var(--lil2);border-radius:999px 999px 0 0;pointer-events:none}
+.dark .split figure .ring{border-color:#c6b0dc66}
+.split figcaption{margin-top:18px;color:var(--soft)}
+.dark .split figcaption{color:#bfb2c8}
+.motto{margin-top:40px;padding:30px 0 0;border-top:1px solid #ffffff26;font:italic 300 30px/1.25 "Cormorant Garamond",serif;color:var(--lil)}
+.sign{font:italic 300 64px/1 "Cormorant Garamond",serif;color:var(--lil2);margin:26px 0 36px}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:70px;padding:110px 0}.split .first-m{order:-1;width:86%}}
+/* quote */
+.quote{background:var(--lil);color:var(--aub);padding:170px 0;text-align:center}
+.quote p{max-width:1100px;margin:0 auto;font:300 clamp(40px,5.4vw,84px)/1.04 "Cormorant Garamond",serif}
+.quote p em{color:#5d4775}
+.quote cite{display:block;margin-top:40px;font:500 11px/1 Jost;letter-spacing:.34em;text-transform:uppercase;font-style:normal}
+/* section heads */
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:64px;flex-wrap:wrap}
+.head .cap{color:var(--lil2)}
+.head h2{font-size:clamp(58px,7.4vw,120px);margin-top:22px}
+.head h2 em{color:var(--lil2)}
+.head p{max-width:330px;color:var(--soft);margin:0}
+/* gallery coverflow */
+.work{background:var(--iv2);padding:150px 0 110px}
+.film{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:30px calc(50vw - 210px);cursor:grab;align-items:center}
+.film::-webkit-scrollbar{display:none}
+.film.drag{cursor:grabbing;scroll-snap-type:none}
+.film button{all:unset;flex:0 0 auto;height:min(70vh,600px);margin:0 -10px;scroll-snap-align:center;cursor:zoom-in;transition:transform .45s ease,opacity .45s ease,filter .45s;transform:scale(var(--s,.78));opacity:var(--o,.5);position:relative;z-index:var(--z,1)}
+.film img{height:100%;width:auto;max-width:none;pointer-events:none;-webkit-user-drag:none;box-shadow:0 40px 70px -40px #2a203099}
+.film button:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+.galbar{display:flex;align-items:center;gap:28px;margin-top:40px}
+.count{font:300 34px/1 "Cormorant Garamond",serif;min-width:110px;margin:0}
+.count span{color:var(--soft);font-size:19px}
+.prog{flex:1;height:1px;background:var(--hair);position:relative}
+.prog i{position:absolute;left:0;top:-1px;height:3px;background:var(--aub);width:10%;transition:left .3s,width .3s}
+.swnav{display:flex;gap:10px}
+.swnav button{width:54px;height:54px;border-radius:50%;border:1px solid var(--aub);background:transparent;color:var(--aub);font:300 20px/1 Jost;cursor:pointer;transition:background .4s,color .4s}
+.swnav button:hover{background:var(--aub);color:var(--iv)}
+@media(max-width:600px){.film{padding:20px calc(50vw - 140px)}.film button{height:min(58vh,calc((100vw - 60px)*1.333))}.galbar{gap:16px}.count{min-width:80px;font-size:28px}}
+/* before after */
+.ba{padding:150px 0}
+.sw{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:10px;scrollbar-width:none;align-items:flex-start}
+.sw::-webkit-scrollbar{display:none}
+.cmp{position:relative;flex:0 0 auto;height:min(68vh,620px);aspect-ratio:var(--ar);max-width:84vw;overflow:hidden;scroll-snap-align:start;background:var(--iv2);user-select:none;-webkit-user-select:none;border-radius:220px 220px 0 0}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.cmp .bf{clip-path:inset(0 calc(100% - var(--p,50%)) 0 0)}
+.cmp .ln{position:absolute;top:0;bottom:0;left:var(--p,50%);width:1px;background:#fff}
+.cmp .k{position:absolute;top:55%;left:var(--p,50%);width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;background:var(--iv);color:var(--aub);display:grid;place-items:center;cursor:ew-resize;touch-action:none;border:0;font:300 16px/1 Jost;box-shadow:0 10px 24px -10px #0007}
+.cmp .k:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+.cmp .tg{position:absolute;bottom:18px;font:500 10px/1 Jost;letter-spacing:.32em;text-transform:uppercase;color:#fff;text-shadow:0 1px 8px #0008;pointer-events:none}
+.cmp .tg.l{left:18px}.cmp .tg.r{right:18px}
+/* connect */
+.connect{background:var(--aub);color:var(--iv);position:relative;overflow:hidden}
+.connect::before{content:"";position:absolute;width:800px;height:800px;left:-300px;bottom:-400px;border-radius:50%;background:radial-gradient(circle,#8f73aa38,transparent 65%)}
+.connect .wrap{position:relative;text-align:center;padding:170px 0}.connect p{margin-left:auto!important;margin-right:auto!important}.connect .row{justify-content:center}
+.connect .cap{color:var(--lil)}
+.connect h2{font-size:clamp(66px,9vw,150px);margin:24px 0 30px}
+.connect h2 em{color:var(--lil)}
+.connect p{max-width:440px;color:#d3c8da;margin:0 0 44px}
+.connect .row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.connect .ig{display:inline-grid;place-items:center;width:54px;height:54px;border-radius:50%;border:1px solid #ffffff55;color:var(--iv);transition:background .4s}
+.connect .ig:hover{background:#ffffff18}
+.connect figure{margin:0;max-width:400px;width:100%;justify-self:center}
+@media(max-width:900px){.connect .wrap{grid-template-columns:1fr;gap:60px;padding:110px 0}.connect figure{width:80%}}
+footer{background:var(--aub);color:#a89bb1;border-top:1px solid #ffffff18;padding:30px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font:400 10.5px/1.6 Jost,sans-serif;letter-spacing:.26em;text-transform:uppercase}
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,1100px);max-height:92vh}
+dialog::backdrop{background:#2a2030f2}
+dialog img{max-height:88vh;width:auto;margin:auto}
+dialog .x{position:fixed;top:18px;right:20px;width:50px;height:50px;border-radius:50%;border:1px solid #fff;background:transparent;color:#fff;font:300 24px/1 Jost;cursor:pointer}
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1.3s ease,transform 1.3s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.mq div,.badge svg{animation:none}}
+@media(max-width:600px){.wrap{width:calc(100% - 40px)}body{font-size:16px}.logo{font-size:22px}header .btn{padding:0 18px}.btn{padding:0 26px}}
+</style>
+</head>
+<body>
+<header id="hd">
+  <div class="wrap">
+    <a class="logo" href="#top">Molly Hair Designs</a>
+    <nav aria-label="Main">
+      <a href="#molly">About Me</a>
+      <a href="https://mollyhairdesigns.freebyrd.pro/new-client-pre-consultation-form/">New Clients</a>
+      <a href="#services">Services</a>
+      <a href="#review">Testimonials</a>
+      <a href="#work">Portfolio</a>
+    </nav>
+    <a class="btn" href="https://mollyhairdesigns.glossgenius.com/services">Book now</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="rv">
+      <p class="cap">Old Town Alexandria VA</p>
+      <h1>A tranquil space for a <em>tailored</em> hair experience</h1>
+      <p class="lede">Healthy, happy hair in a calm studio where you can breathe deep, relax and be heard.</p>
+      <div class="row">
+        <a class="btn" href="https://mollyhairdesigns.freebyrd.pro/new-client-pre-consultation-form/">New clients click here</a>
+        <a class="tl" href="https://www.instagram.com/curls.cuts.and.color/">Instagram</a>
+      </div>
+    </div>
+    <figure class="pf rv">
+      <span class="ring" aria-hidden="true"></span>
+      <div class="arch"><img src="img/molly.jpg" alt="Molly Maguire, owner of Molly Hair Designs" width="733" height="1100"></div>
+      <a class="badge" href="https://mollyhairdesigns.glossgenius.com/services" aria-label="Book now">
+        <svg viewBox="0 0 132 132" aria-hidden="true"><defs><path id="c" d="M66,66 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs><text font-family="Jost" font-size="10.5" letter-spacing="4.2" fill="#2a2030"><textPath href="#c">BOOK NOW &#183; MOLLY HAIR DESIGNS &#183; </textPath></text></svg>
+        <b>M</b>
+      </a>
+      <figcaption class="cap"><span>Molly Maguire</span><span>Owner &amp; stylist</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="mq" aria-hidden="true"><div>Cuts <i>&#10022;</i> Color <i>&#10022;</i> Treatments <i>&#10022;</i> Curls <i>&#10022;</i> Balayage <i>&#10022;</i> Blowouts <i>&#10022;</i> Old Town Alexandria <i>&#10022;</i> Cuts <i>&#10022;</i> Color <i>&#10022;</i> Treatments <i>&#10022;</i> Curls <i>&#10022;</i> Balayage <i>&#10022;</i> Blowouts <i>&#10022;</i> Old Town Alexandria <i>&#10022;</i> Cuts <i>&#10022;</i> Color <i>&#10022;</i> Treatments <i>&#10022;</i> Curls <i>&#10022;</i> Balayage <i>&#10022;</i> Blowouts <i>&#10022;</i> Old Town Alexandria <i>&#10022;</i> Cuts <i>&#10022;</i> Color <i>&#10022;</i> Treatments <i>&#10022;</i> Curls <i>&#10022;</i> Balayage <i>&#10022;</i> Blowouts <i>&#10022;</i> Old Town Alexandria <i>&#10022;</i> </div></div>
+
+<section class="wrap intro" id="services">
+  <p class="cap rv">Services</p>
+  <h2 class="rv">Healthy, <em>Happy</em> Hair</h2>
+  <div class="cols rv">
+    <p>Haircuts should be tailored to suit your life, while color allows you to truly express yourself. Treatments maintain hair health through all the things life throws at your tresses.</p>
+    <p>I want to help you present yourself to the world the way you want to be seen. Please take a look around and see how I can help you be your best self.</p>
+  </div>
+</section>
+
+<div class="wrap svc">
+  <article class="srow">
+    <div class="pic rv"><div class="arch"><img src="img/cut.jpg" alt="Short textured haircut in front of the studio's green wall" loading="lazy" width="385" height="480"></div></div>
+    <div class="rv">
+      <span class="n">01</span>
+      <h3>Cut for Style <em>and Hair Health</em></h3>
+      <p>Keep your hair healthy and happy with cuts crafted to work for you. Keep your soul happy by adding dimension and movement that you can see and feel.</p>
+      <a class="btn dark" href="https://mollyhairdesigns.glossgenius.com/services">Book now</a>
+    </div>
+  </article>
+  <article class="srow">
+    <div class="pic rv"><div class="arch"><img src="img/color.jpg" alt="Rich burgundy color with a soft side braid" loading="lazy" width="360" height="480"></div></div>
+    <div class="rv">
+      <span class="n">02</span>
+      <h3>Color <em>to Enhance</em></h3>
+      <p>How can I make your hair day better? Be it highlights or balayage, root coverage or something else entirely (I see you mermaids and unicorns) I use all the tools in my arsenal to keep your hair healthy, soft and beautiful while achieving your dream hair.</p>
+      <a class="btn dark" href="https://mollyhairdesigns.glossgenius.com/services">Book now</a>
+    </div>
+  </article>
+  <article class="srow">
+    <div class="pic rv"><div class="arch"><img src="img/treat.jpg" alt="Glossy dimensional blonde after a strengthening treatment" loading="lazy" width="360" height="480"></div></div>
+    <div class="rv">
+      <span class="n">03</span>
+      <h3>Treatments <em>for Healthy Hair</em></h3>
+      <p>Are you struggling with dull, flat hair, constantly waking up with a tangled mess, or dealing with dry fragile tresses? All my lightening services include a strengthening and bond building treatment. You can always treat yourself with a wash, blowout and a treatment to revive your locks!</p>
+      <a class="btn dark" href="https://mollyhairdesigns.glossgenius.com/services">Book now</a>
+    </div>
+  </article>
+</div>
+
+<section class="review" id="review">
+  <div class="wrap rv">
+    <p class="cap">Kind words</p>
+    <blockquote>&ldquo;Found my new stylist. <em>Period.</em> Can't wait to return for my next look.&rdquo;</blockquote>
+    <cite>Stephanie C.</cite>
+  </div>
+</section>
+
+<div class="dark">
+  <section class="wrap split" id="chair">
+    <div class="rv">
+      <p class="cap">The experience</p>
+      <h2>What's it like to sit <em>in my chair?</em></h2>
+      <p>My studio provides a perfect place for a relaxing hair experience like none other. Come sit down, breathe deep and relax while we get your hair right, with real honest conversation, or quiet contemplation; whatever suits you.</p>
+      <p>From our first appointment to our 100th, when you trust me with how you look I always perform a thorough consultation. This is the backbone of everything we're going to do. I want to see pictures, know what you love and hate, and what has and hasn't worked in the past. I've learned from the best in my industry so I'm confident we can achieve your hair goals.</p>
+      <p>Sometimes you just need to recharge, that's where I come in. Sit in my chair and let me refresh your hair while you get some PMA in your day! If you want to chat the whole time we're together, great! If you want to close your eyes and zone out or drift off, no problem! I'm here to help you.</p>
+      <p class="motto">Oh and just a heads up, it's been said that my motto is &ldquo;ain't no bad joke if it's a dad joke&rdquo;</p>
+    </div>
+    <figure class="rv first-m"><span class="ring" aria-hidden="true"></span><div class="arch"><img src="img/studio.jpg" alt="Molly's studio: the round mirror, styling station and green wall" loading="lazy" width="900" height="1200"></div><figcaption class="cap">The studio</figcaption></figure>
+  </section>
+</div>
+
+<section class="wrap split" id="molly">
+  <figure class="rv first-m"><span class="ring" aria-hidden="true"></span><div class="arch"><img src="img/chair.jpg" alt="Molly at her station, reflected in the round mirror with fresh flowers" loading="lazy" width="825" height="1100"></div><figcaption class="cap">Molly, at her station</figcaption></figure>
+  <div class="rv">
+    <p class="cap">Meet your stylist</p>
+    <h2>Hi! <em>I'm Molly</em></h2>
+    <p>Mine is a tale as old as time: went to school, got a degree, didn't use it and now I'm a bartender turned stylist. For 4 amazing years I called PR at Partners home. A year ago I could feel it in my gut that it was time to grow. Molly Hair Designs was born because I wanted to offer you a tailored experience unlike anything I could achieve in a traditional salon atmosphere. I am truly blessed to have such amazing clients who fill my days with consistently good energy! To all my current clients, thank you! To everyone just joining my family for the first time, welcome! I cannot wait to meet you!</p>
+    <p>A haircut is more than scissors and a comb, a color service is more than a bowl and a brush; it is an experience, it is a relationship and it is sacred to me. When you are in my chair what you can expect is a thorough consultation, attention to detail and hair you want to show off. Don't worry if you "don't know the right words" we will talk, we will look at pictures and we will figure it out before any service starts. I appreciate the trust you give to me and I want to be sure you feel comfortable with my understanding of your desires before we start any service. I enjoy using my skills to help you feel like the best version of yourself. I will look after you to make sure you look and feel great when you leave.</p>
+    <p class="sign">Molly</p>
+    <a class="btn dark" href="https://mollyhairdesigns.glossgenius.com/services">Book now</a>
+  </div>
+</section>
+
+<section class="quote">
+  <div class="wrap rv">
+    <p>&ldquo;You are not just enough, you are <em>amazing and deserving</em> and we're going to level up your hair.&rdquo;</p>
+    <cite>Molly Maguire</cite>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap head rv">
+    <div><p class="cap">Portfolio</p><h2>The <em>work</em></h2></div>
+    <p>Every photo shown whole. Drag or use the arrows, tap any one to see it bigger.</p>
+  </div>
+  <div class="film" id="film" aria-label="Portfolio photos"></div>
+  <div class="wrap galbar">
+    <p class="count" id="count">01 <span>/ 00</span></p>
+    <div class="prog" aria-hidden="true"><i id="prog"></i></div>
+    <div class="swnav"><button type="button" id="gprev" aria-label="Previous photo">&larr;</button><button type="button" id="gnext" aria-label="Next photo">&rarr;</button></div>
+  </div>
+</section>
+
+<section class="wrap ba" id="before-after">
+  <div class="head rv">
+    <div><p class="cap">Transformations</p><h2>Before <em>&amp;</em> After</h2></div>
+    <div><p style="margin-bottom:22px">Drag the circle to compare. Swipe for more.</p><div class="swnav"><button type="button" id="baprev" aria-label="Previous before and after">&larr;</button><button type="button" id="banext" aria-label="Next before and after">&rarr;</button></div></div>
+  </div>
+  <div class="sw" id="bagrid"></div>
+</section>
+
+<section class="connect" id="connect">
+  <div class="wrap">
+    <div class="rv">
+      <p class="cap">Visit the studio</p>
+      <h2>Let's <em>connect</em></h2>
+      <p>New here? Start with the quick pre-consultation form so we're on the same page before you ever sit down.</p>
+      <div class="row">
+        <a class="btn" href="https://mollyhairdesigns.glossgenius.com/">Book now</a>
+        <a class="btn out" href="https://mollyhairdesigns.freebyrd.pro/new-client-pre-consultation-form/">New clients</a>
+        <a class="ig" href="https://www.instagram.com/curls.cuts.and.color/" aria-label="Molly on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>Molly Hair Designs &nbsp;/&nbsp; Old Town Alexandria VA</span><span>Made with 💜 by FreeByrd</span></div></footer>
+
+<dialog id="lb" aria-label="Photo"><button class="x" type="button" aria-label="Close">&times;</button><img alt=""></dialog>
+
+<script>
+(function(){
+  const skip=new Set(['p12','p33']);
+  const port=[...Array.from({length:15},(_,i)=>'q'+String(i+1).padStart(2,'0')),...Array.from({length:39},(_,i)=>'p'+String(i+1).padStart(2,'0')).filter(n=>!skip.has(n))];
+  const f=document.getElementById('film'),cnt=document.getElementById('count'),pg=document.getElementById('prog'),N=port.length,pad=n=>String(n).padStart(2,'0');
+  port.forEach((n,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','View photo '+(i+1)+' larger');b.innerHTML='<img src="img/'+n+'.jpg" alt="Hair by Molly" loading="'+(i<6?'eager':'lazy')+'" draggable="false">';f.appendChild(b)});
+  const upd=()=>{const max=f.scrollWidth-f.clientWidth,r=max>0?f.scrollLeft/max:0;const vis=f.clientWidth/f.scrollWidth;pg.style.width=(vis*100)+'%';pg.style.left=(r*(100-vis*100))+'%';const c=f.scrollLeft+f.clientWidth/2;let idx=0;[...f.children].forEach((b,i)=>{if(b.offsetLeft<=c)idx=i});cnt.innerHTML=pad(idx+1)+' <span>/ '+pad(N)+'</span>';[...f.children].forEach(b=>{const d=Math.min(1,Math.abs(b.offsetLeft+b.offsetWidth/2-c)/(f.clientWidth*.42));b.style.setProperty('--s',(1-.22*d).toFixed(3));b.style.setProperty('--o',(1-.55*d).toFixed(3));b.style.setProperty('--z',Math.round(10-9*d))})};
+  f.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});addEventListener('resize',upd);setTimeout(upd,300);
+  const gstep=d=>{const c=f.scrollLeft+f.clientWidth/2;const kids=[...f.children];let i=0;kids.forEach((b,j)=>{if(Math.abs(b.offsetLeft+b.offsetWidth/2-c)<Math.abs(kids[i].offsetLeft+kids[i].offsetWidth/2-c))i=j});const t=kids[Math.max(0,Math.min(kids.length-1,i+d))];f.scrollTo({left:t.offsetLeft+t.offsetWidth/2-f.clientWidth/2,behavior:'smooth'})};
+  document.getElementById('gprev').onclick=()=>gstep(-1);document.getElementById('gnext').onclick=()=>gstep(1);
+  let down=null,moved=false;
+  f.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down={x:e.clientX,s:f.scrollLeft};moved=false});
+  addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-down.x;if(Math.abs(dx)>5){moved=true;f.classList.add('drag')}if(moved)f.scrollLeft=down.s-dx});
+  addEventListener('pointerup',()=>{if(!down)return;down=null;if(moved){const c=f.scrollLeft+f.clientWidth/2;let best=f.children[0];[...f.children].forEach(b=>{if(Math.abs(b.offsetLeft+b.offsetWidth/2-c)<Math.abs(best.offsetLeft+best.offsetWidth/2-c))best=b});f.classList.remove('drag');f.scrollTo({left:best.offsetLeft+best.offsetWidth/2-f.clientWidth/2,behavior:'smooth'})}});
+  f.addEventListener('click',e=>{if(moved){e.stopPropagation();e.preventDefault();moved=false}},true);
+  f.addEventListener('keydown',e=>{if(e.key==='ArrowRight')gstep(1);if(e.key==='ArrowLeft')gstep(-1)});
+  const pairs=[['s1',980/1621],['s2',981/1857],['s3',923/2000],['o1',.667],['o2',.667],['o3',.667],['o4',.667],['o5',.667],['o6',.667],['o7',.667],['o8',.667]];
+  const g=document.getElementById('bagrid');
+  pairs.forEach(([n,ar])=>{
+    const c=document.createElement('div');c.className='cmp';c.style.setProperty('--ar',ar);
+    c.innerHTML='<img src="img/'+n+'-after.jpg" alt="After, by Molly" loading="lazy"><img class="bf" src="img/'+n+'-before.jpg" alt="Before" loading="lazy"><span class="tg l">Before</span><span class="tg r">After</span><span class="ln"></span><button class="k" type="button" role="slider" aria-label="Compare before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">&#8249;&#8250;</button>';
+    g.appendChild(c);
+    const k=c.querySelector('.k');let p=50;
+    const set=v=>{p=Math.max(0,Math.min(100,v));c.style.setProperty('--p',p+'%');k.setAttribute('aria-valuenow',Math.round(p))};
+    const at=e=>{const r=c.getBoundingClientRect();set((e.clientX-r.left)/r.width*100)};
+    let drag=false;
+    c.addEventListener('pointerdown',e=>{const r=c.getBoundingClientRect(),x=r.left+r.width*p/100;if(e.target===k||Math.abs(e.clientX-x)<44||e.pointerType==='mouse'){drag=true;c.setPointerCapture(e.pointerId);at(e);e.preventDefault()}});
+    c.addEventListener('pointermove',e=>{if(drag)at(e)});
+    c.addEventListener('pointerup',()=>drag=false);c.addEventListener('pointercancel',()=>drag=false);
+    k.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){set(p-5);e.preventDefault()}if(e.key==='ArrowRight'){set(p+5);e.preventDefault()}});
+  });
+  const step=d=>{const c=g.querySelector('.cmp');g.scrollBy({left:d*(c?c.offsetWidth+20:400)})};
+  document.getElementById('baprev').onclick=()=>step(-1);document.getElementById('banext').onclick=()=>step(1);
+  const hd=document.getElementById('hd'),hs=()=>hd.classList.toggle('solid',scrollY>innerHeight*.75);addEventListener('scroll',hs,{passive:true});hs();
+  f.querySelectorAll('img').forEach(i=>i.addEventListener('load',upd));
+  const lb=document.getElementById('lb'),li=lb.querySelector('img');
+  document.addEventListener('click',e=>{const b=e.target.closest('.film button');if(!b)return;li.src=b.querySelector('img').src;lb.showModal()});
+  lb.addEventListener('click',e=>{if(e.target!==li)lb.close()});
+  const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+})();
+</script>
+<script src="decision.js"></script>
+</body>
+</html>
